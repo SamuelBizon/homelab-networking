@@ -2,12 +2,12 @@
 
 
 ## Contents
-- [Proxmox VMs & LXCs (Auto-managed)](#proxmox-vms--lxcs-auto-managed)
+- [Proxmox VMs & LXCs (Auto-generated)](#proxmox-vms--lxcs-auto-generated)
 - [VLANs & Subnets](#vlans--subnets)
 - [Network Gear & Management](#network-gear--management)
 
 
-## Proxmox VMs & LXCs (Auto-managed)
+## Proxmox VMs & LXCs (Auto-generated)
 <!-- BEGIN PROXMOX_VMS -->
 | VMID | Name | Node | VLAN | IP |
 | :--- | :--- | :--- | :--- | :--- |
