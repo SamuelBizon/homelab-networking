@@ -2,5 +2,5 @@
 
 ![homelab-network](diagrams/homelab-network-infra.drawio.png)
 
-# IP Inventory
+# IP/VLAN Inventory
 Located at docs/ips.md
