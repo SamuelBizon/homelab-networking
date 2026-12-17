@@ -11,6 +11,16 @@
 <!-- BEGIN PROXMOX_VMS -->
 | VMID | Name | Node | VLAN | IP |
 | :--- | :--- | :--- | :--- | :--- |
+| 100 | `sb-dc2-ai-edits` | pve3 | vlan3 | `10.102.3.115` |
+| 101 | `sb-dc2-technitium-dns` | pve2 | vlan3 | `10.102.3.130` |
+| 108 | `sb-dc2-prometheus-grafana` | pve3 | vlan3 | `10.102.3.116` |
+| 121 | `sb-dc2-k8s-m1` | pve1 | vlan3 | `10.102.3.121` |
+| 122 | `sb-dc2-k8s-m2` | pve2 | vlan3 | `10.102.3.122` |
+| 123 | `sb-dc2-k8s-m3` | pve3 | vlan3 | `10.102.3.123` |
+| 124 | `sb-dc2-k8s-w1` | pve1 | vlan3 | `10.102.3.124` |
+| 125 | `sb-dc2-k8s-w2` | pve2 | vlan3 | `10.102.3.125` |
+| 126 | `sb-dc2-k8s-w3` | pve3 | vlan3 | `10.102.3.126` |
+| 310 | `sb-dc2-truenas` | pve1 | br_intel (vlan2) | `10.102.2.110` |
 <!-- END PROXMOX_VMS -->
 
 
