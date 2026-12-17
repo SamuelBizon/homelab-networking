@@ -13,7 +13,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | 100 | `sb-dc2-ai-edits` | pve3 | vlan3 | `10.102.3.115` |
 | 101 | `sb-dc2-technitium-dns` | pve2 | vlan3 | `10.102.3.130` |
-| 108 | `sb-dc2-prometheus-grafana` | pve3 | vlan3 | `10.102.3.116` |
+| 108 | `sb-dc2-prometheus-grafana` | pve3 | vlan3<br>vlan4 | `10.102.3.116`<br>`10.102.4.116` |
 | 121 | `sb-dc2-k8s-m1` | pve1 | vlan3 | `10.102.3.121` |
 | 122 | `sb-dc2-k8s-m2` | pve2 | vlan3 | `10.102.3.122` |
 | 123 | `sb-dc2-k8s-m3` | pve3 | vlan3 | `10.102.3.123` |
