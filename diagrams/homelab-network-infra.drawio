@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="dcDCHpPS26NxPoMxTijg">
-    <mxGraphModel dx="1469" dy="882" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="239" dy="170" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -377,7 +377,7 @@
         <mxCell id="BItoVFzwWAWpJgLE0GNH-180" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
           <mxGeometry height="100" width="350" x="310" y="420" as="geometry" />
         </mxCell>
-        <mxCell id="BItoVFzwWAWpJgLE0GNH-181" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;line-height: 100%; font-size: 5px;&quot;&gt;&lt;font style=&quot;line-height: 100%;&quot;&gt;(front view - TP-Link TL-FC311A-2)&lt;/font&gt;&lt;br&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="BItoVFzwWAWpJgLE0GNH-181" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;line-height: 100%; font-size: 5px;&quot;&gt;&lt;font style=&quot;line-height: 100%;&quot;&gt;(front view - TP-Link TL-SG1016PE)&lt;/font&gt;&lt;br&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="10" width="101.5" x="324" y="420" as="geometry" />
         </mxCell>
         <mxCell id="BItoVFzwWAWpJgLE0GNH-182" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;&quot;&gt;&lt;b style=&quot;font-size: 15px;&quot;&gt;TP-Link&lt;/b&gt;&lt;/font&gt;" vertex="1">

@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="dcDCHpPS26NxPoMxTijg">
-    <mxGraphModel dx="1573" dy="945" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1469" dy="882" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -533,8 +533,8 @@
         <mxCell id="BItoVFzwWAWpJgLE0GNH-235" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=light-dark(#000000,#FF0000);fillColor=none;align=left;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FF0000);strokeWidth=0;" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;tagged: 3,5,10,99&lt;br&gt;untagged: 1&amp;lt;-&amp;gt;2&lt;/font&gt;" vertex="1">
           <mxGeometry height="30" width="76.25" x="673.75" y="485" as="geometry" />
         </mxCell>
-        <mxCell id="BItoVFzwWAWpJgLE0GNH-236" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#A9C4EB);" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;untagged vlan10&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;10.102.10.2&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="70" x="390" y="660" as="geometry" />
+        <mxCell id="BItoVFzwWAWpJgLE0GNH-236" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#A9C4EB);" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;untagged vlan10&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="55" x="390" y="660" as="geometry" />
         </mxCell>
         <mxCell id="BItoVFzwWAWpJgLE0GNH-238" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="RPI" vertex="1">
           <mxGeometry height="20" width="61.25" x="598.75" y="340" as="geometry" />
